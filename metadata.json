@@ -1,0 +1,6 @@
+{
+  "name": "Bliźniak Budowy 4D",
+  "description": "Interaktywny cyfrowy bliźniak budowy 4D z wizualizacją 3D postępu prac, osią czasu oraz analizą odchyleń z raportów CSV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
